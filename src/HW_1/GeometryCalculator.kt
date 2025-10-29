@@ -1,3 +1,5 @@
+package HW_1
+
 class GeometryCalculator {
 
     fun rectangleInfo(width: Int, height: Int) {

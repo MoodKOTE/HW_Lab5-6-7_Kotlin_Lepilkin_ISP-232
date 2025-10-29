@@ -1,3 +1,5 @@
+package HW_1
+
 class Group {
     var groupName: String = ""
     val students = mutableListOf<Student>()

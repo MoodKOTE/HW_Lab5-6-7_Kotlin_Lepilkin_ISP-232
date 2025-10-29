@@ -34,7 +34,7 @@ fun main() {
 //
 //    val contract = Contract(
 //        clientName = "Торговец Грам",
-//        taskDescription = "Сопровождение каравана",
+//        taskDescription = "Сопровождение караванаa",
 //        reward = 1500,
 //        isUrgent = true
 //    )

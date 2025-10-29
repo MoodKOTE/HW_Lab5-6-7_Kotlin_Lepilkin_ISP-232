@@ -1,3 +1,5 @@
+package HW_1
+
 class Student {
     var name: String = ""
     var age: Int = 0
