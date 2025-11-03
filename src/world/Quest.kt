@@ -51,10 +51,15 @@ class Quest(
     title: String,
     val duration: Int,
     reward: Int,
-    val difficulty: String
+    val difficulty: String,
+    val questType: QuestType
 ): Mission(title,reward) {
     fun printInfo() {
-        println("Название квеста: ${this.title} Время выполнения: ${this.duration} Награда: ${this.reward} золотых Уровень сложности: ${this.difficulty}")
+        println("Название квеста: ${this.title} | Время выполнения: ${this.duration} | Награда: ${this.reward} золотых монет | Уровень сложности: ${this.difficulty} | Тип Квеста: ${questType.description}")
+    }
+    fun describe() {
+        println("Квест '$title' на $duration часов, сложность: $difficulty, награда: $reward золотых")
+        println("Тип квеста: ${questType.description}")
     }
 
     fun isHard(): Boolean {
@@ -69,6 +74,10 @@ class Quest(
         if (duration == 0) return 0
         return reward / duration
     }
+    fun isExplore(): Boolean {
+        return questType == QuestType.EXPLORE
+    }
+
 }
 
 //}
